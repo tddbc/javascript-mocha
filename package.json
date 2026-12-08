@@ -20,7 +20,15 @@
   },
   "overrides": {
     "diff": "^8.0.4",
-    "serialize-javascript": "^7.1.5"
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.9",
+    "serialize-javascript": "^7.1.5",
+    "espower-loader": {
+      "minimatch": "^3.0.0"
+    },
+    "multi-stage-sourcemap": {
+      "minimatch": "^3.0.0"
+    }
   },
   "directories": {
     "test": "test"
